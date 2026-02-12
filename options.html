@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soundboard Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎵 Soundboard Settings</h1>
+      <p>Add custom emoji-sound combinations for your meetings!</p>
+    </header>
+    
+    <section class="add-sound">
+      <h2>➕ Add New Sound</h2>
+      <form id="add-sound-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="emoji">Emoji</label>
+            <input type="text" id="emoji" placeholder="👏" maxlength="4" required>
+          </div>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Applause" maxlength="20" required>
+          </div>
+          <div class="form-group">
+            <label for="color">Color</label>
+            <input type="color" id="color" value="#4facfe">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="sound-file">Sound File (MP3, WAV, OGG)</label>
+          <input type="file" id="sound-file" accept="audio/*" required>
+        </div>
+        <button type="submit" class="btn-primary">Add Sound</button>
+      </form>
+    </section>
+    
+    <section class="current-sounds">
+      <h2>🎹 Current Sounds</h2>
+      <div id="sounds-list" class="sounds-list">
+        <!-- Sounds will be rendered here -->
+      </div>
+    </section>
+    
+    <section class="actions">
+      <button id="reset-defaults" class="btn-secondary">Reset to Defaults</button>
+    </section>
+    
+    <footer>
+      <p>💡 Tip: Share your browser tab with audio enabled in Zoom/Meet/Teams to let everyone hear the sounds!</p>
+    </footer>
+  </div>
+  
+  <script src="options.js"></script>
+</body>
+</html>

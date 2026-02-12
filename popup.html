@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meeting Soundboard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎵 Soundboard</h1>
+      <div class="controls">
+        <input type="range" id="volume" min="0" max="100" value="80" title="Volume">
+        <button id="settings-btn" title="Add/Remove Sounds">⚙️</button>
+      </div>
+    </header>
+    
+    <div id="sound-grid" class="sound-grid">
+      <!-- Buttons will be dynamically generated -->
+    </div>
+    
+    <div id="playing-indicator" class="playing-indicator hidden">
+      <span class="pulse"></span> Playing...
+    </div>
+    
+    <footer>
+      <p>Share browser tab with audio in your meeting!</p>
+    </footer>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
